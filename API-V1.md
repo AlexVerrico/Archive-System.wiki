@@ -1,5 +1,5 @@
 All requests to the API must be authorised.  
-You must include the `id` and `auth` keys in your request body to accomplish this.  
+You must include the `uid` (user id) and `auth` keys in your request body to accomplish this.  
 The default base url for this api is `/api/v1`  
 <br/>
 ### /seek/by_id (GET)
