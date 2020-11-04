@@ -7,4 +7,4 @@ The default base url for this api is `/api/v1`
  - id: ID of the entry to retrieve.  
 
 **Returns:**  
-Dictionary containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`
+JSON dictionary containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`
