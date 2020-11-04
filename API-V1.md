@@ -1,10 +1,10 @@
 All requests to the API must be authorised.  
 You must include the `id` and `auth` keys in your request body to accomplish this.  
-The default base url for this api is `/api/v1/`  
+The default base url for this api is `/api/v1`  
 <br/>
-#### Seek from DB by ID:  
+### /seek/by_id 
 **Parameters:**  
- - ID: ID of the entry to retrieve.  
+ - id: ID of the entry to retrieve.  
 
 **Returns:**  
 Dictionary containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`
