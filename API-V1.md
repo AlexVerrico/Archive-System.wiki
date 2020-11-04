@@ -7,4 +7,11 @@ The default base url for this api is `/api/v1`
  - id: ID of the entry to retrieve.  
 
 **Returns:**  
-JSON dictionary containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`
+JSON dictionary containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`  
+
+### /update/by_id (POST)
+**parameters**:  
+ - id: ID of the entry to update
+ - data: a dictionary containing the following keys: `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`  
+**returns**:  
+Nothing.  
