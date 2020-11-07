@@ -60,7 +60,7 @@ Eg.
 ### /seek/by_tag (GET)
 Searches for any entries who's tag(s) contain the value submitted
 **Parameters:**  
- - tag: the tag to search for. Note that submitting the value "tor" will match any results with the tag "vic_**tor**_ia" as it contains "tor".
+ - tag: the tag to search for. Note that submitting the value "tor" will match any results with the tag "vic***tor***ia" as it contains "tor".
 
 **Returns:**  
 If there's no results, it will return a JSON dictionary in the following format: `{'tag': _tag, 'id': "no_results"}` where `_tag` is the tag that you submitted.  
