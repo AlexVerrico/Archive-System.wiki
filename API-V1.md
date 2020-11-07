@@ -57,6 +57,39 @@ Eg.
 ```
 
 
+### /seek/by_tag (GET)
+Searches for any entries who's tag(s) contain the value submitted
+**Parameters:**  
+ - tag: the tag to search for. Note that submitting the value "tor" will match any results with the tag "vic_**tor**_ia" as it contains "tor".
+
+**Returns:**  
+If there's no results, it will return a JSON dictionary in the following format: `{'tag': _tag, 'id': "no_results"}` where `_tag` is the tag that you submitted.  
+If there is results, it will return a JSON list of dictionaries containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`  
+Eg. 
+```
+[
+  {
+    "id": "000001",
+    "location": "location1",
+    "name": "name12",
+    "origin": "origin1",
+    "path": "path12",
+    "retrieval_date": "retrieval_date1",
+    "tags": "tag1,tag2"
+  },
+  {
+    "id": "000002",
+    "location": "location1",
+    "name": "name12",
+    "origin": "origin1",
+    "path": "path12",
+    "retrieval_date": "retrieval_date1",
+    "tags": "tag1,tag2"
+  }
+]
+```
+
+
 ### /update/by_id (POST)
 Updates the entry that has the exact same id
 **parameters**:  
