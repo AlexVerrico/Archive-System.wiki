@@ -30,8 +30,8 @@ Searches for any entries who's name contains the value submitted
  - name: the name to search for
 
 **Returns:**  
-If there's no results, it will return a JSON dictionary in the following format: `{'name': _name, 'id': "no_results"}` where `_name` is the name that you submitted.
-If theres is results, it will return a JSON list of dictionaries containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`  
+If there's no results, it will return a JSON dictionary in the following format: `{'name': _name, 'id': "no_results"}` where `_name` is the name that you submitted.  
+If there is results, it will return a JSON list of dictionaries containing the keys `id`, `name`, `origin`, `retrieval_date`, `location`, `path`, and `tags`  
 Eg. 
 ```
 [
