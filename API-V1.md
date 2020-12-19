@@ -4,7 +4,7 @@ The default base url for this api is `/api/v1`
 <br/>
 
 ### /seek/by_id (GET)
-Returns the entry that has the exact same id as what is submitted
+Returns the entry that has the exact same id as what is submitted  
 **Parameters:**  
  - id: ID of the entry to retrieve.  
 
